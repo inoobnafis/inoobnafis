@@ -11,7 +11,7 @@
 Just a developer who loves building things, exploring technologies, and turning ideas into reality.
 
 <p>
-  <a href="https://t.me/PandaStack"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://t.me/itszuzudev"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://t.me/NoobNafis"><img src="https://img.shields.io/badge/Contact_Me-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Contact" /></a>
   <a href="#faq"><img src="https://img.shields.io/badge/FAQ-555555?style=for-the-badge&logo=readthedocs&logoColor=white" alt="FAQ" /></a>
 </p>
@@ -60,7 +60,7 @@ I'm open to interesting projects, collaborations, and opportunities to learn and
 Have an idea or project in mind? Feel free to connect with me on Telegram.
 
 <p>
-  <a href="https://t.me/PandaStack"><img src="https://img.shields.io/badge/Telegram_Channel-26A5E0?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
+  <a href="https://t.me/itszuzudev"><img src="https://img.shields.io/badge/Telegram_Channel-26A5E0?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
   <a href="https://t.me/NoobNafis"><img src="https://img.shields.io/badge/Direct_Message-2CA5E0?style=flat-square&logo=telegram&logoColor=white" alt="Direct Message" /></a>
 </p>
 
@@ -78,7 +78,7 @@ I work with Python, C, Dart, Flutter, Node.js, JavaScript, HTML, and CSS.
 
 **How can you contact me?**
 
-You can join my [Telegram Channel](https://t.me/PandaStack) or message me directly at [@NoobNafis](https://t.me/NoobNafis).
+You can join my [Telegram Channel](https://t.me/itszuzudev) or message me directly at [@NoobNafis](https://t.me/NoobNafis).
 
 ---
 
